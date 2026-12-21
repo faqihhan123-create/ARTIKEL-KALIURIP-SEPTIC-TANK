@@ -1,0 +1,13 @@
+Taruh 11 foto di folder ini dengan nama persis (huruf kecil):
+01-sampul.jpg
+02-kondisi-kolam.jpg
+03-saluran-pipa.jpg
+04-ikan-lele.jpg
+05-kolam-pembanding.jpg
+06-septic-tank-sni.jpg
+07-survei-kolam-1.jpg
+08-survei-kolam-2.jpg
+09-survei-kolam-3.jpg
+10-survei-kolam-4.jpg
+11-survei-kolam-5.jpg
+(boleh .jpg / .jpeg / .png / .webp)
