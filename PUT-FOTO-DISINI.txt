@@ -1,8 +1,0 @@
-Taruh 6 foto di folder ini dengan nama persis:
-01-sampul.jpg
-02-kondisi-kolam.jpg
-03-saluran-pipa.jpg
-04-ikan-lele.jpg
-05-kolam-pembanding.jpg
-06-septic-tank-sni.jpg
-(boleh .jpg / .jpeg / .png / .webp)
