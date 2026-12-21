@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kolam Ikan sebagai Pembuangan Limbah Toilet — Desa Kaliurip, Madukara, Banjarnegara</title>
+  <meta name="description" content="Artikel kesehatan lingkungan tentang permasalahan penggunaan kolam ikan sebagai tempat pembuangan limbah toilet di Desa Kaliurip, Kecamatan Madukara, Kabupaten Banjarnegara." />
+  <meta name="theme-color" content="#e6e7e9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2338404a'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23e6e7e9' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23e6e7e9'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Terapkan tema lebih awal agar tidak berkedip -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("kaliurip-theme");
+        var theme = saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Latar abstrak tetap -->
+  <div class="bg-art" aria-hidden="true">
+    <span class="bg-blob bg-blob--1"></span>
+    <span class="bg-blob bg-blob--2"></span>
+    <span class="bg-blob bg-blob--3"></span>
+    <span class="bg-grid"></span>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <div class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#atas" class="brand" aria-label="Ke bagian atas">
+        <span class="brand__mark">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="16" cy="16" r="10"/><circle cx="16" cy="16" r="3.2" fill="currentColor"/></svg>
+        </span>
+        <span class="brand__text">Sanitasi <strong>Kaliurip</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="#permasalahan">Permasalahan</a>
+        <a href="#bahaya">Bahaya</a>
+        <a href="#penanganan">Penanganan</a>
+        <a href="#dokumentasi">Dokumentasi</a>
+        <a href="#kesimpulan">Kesimpulan</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Ganti mode terang / gelap" title="Ganti mode terang / gelap">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main id="atas">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <!-- dekorasi abstrak hero -->
+      <div class="hero__art" aria-hidden="true">
+        <span class="shape shape--ring px" data-speed="0.06" style="width:420px;height:420px;left:-160px;top:40px"></span>
+        <span class="shape shape--dots px" data-speed="-0.05" style="width:180px;height:140px;left:6%;bottom:90px"></span>
+        <span class="shape shape--lines px" data-speed="0.04" style="width:200px;height:200px;right:-60px;top:80px;border-radius:50%"></span>
+        <svg class="shape shape--svg float-slow" style="left:44%;top:70px;width:90px" viewBox="0 0 90 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M3 15c8-14 14 14 22 0s14 14 22 0 14 14 22 0 14 14 18 0"/></svg>
+        <svg class="shape shape--svg float" style="right:8%;bottom:120px;width:56px" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M28 6 52 48H4z"/></svg>
+        <svg class="shape shape--svg spin" style="left:40%;bottom:60px;width:44px" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M22 4v36M4 22h36"/></svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <span class="kicker"><i></i> Artikel · Kesehatan Lingkungan</span>
+          <h1>Permasalahan Penggunaan <em>Kolam Ikan</em> sebagai Tempat Pembuangan Limbah Toilet</h1>
+          <p class="hero__place">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Desa Kaliurip, Kecamatan Madukara, Kabupaten Banjarnegara
+          </p>
+          <p class="hero__lede">Kesadaran masyarakat akan pentingnya septic tank masih tergolong rendah. Sebagian warga masih memanfaatkan kolam ikan untuk menampung limbah toilet, padahal kebiasaan ini berisiko bagi kesehatan dan lingkungan.</p>
+
+          <ul class="chips">
+            <li><strong>4</strong> bagian pembahasan</li>
+            <li><strong>4</strong> risiko utama</li>
+            <li><strong>7</strong> langkah penanganan</li>
+          </ul>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#permasalahan">Mulai Membaca
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#kesimpulan">Langsung ke Kesimpulan</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" style="--d:.15s">
+          <span class="orbit orbit--1" aria-hidden="true"></span>
+          <span class="orbit orbit--2" aria-hidden="true"></span>
+          <span class="shape shape--disc float" style="width:110px;height:110px;right:2%;top:-10px" aria-hidden="true"></span>
+          <span class="shape shape--square float-slow" style="width:90px;height:90px;left:0;bottom:30px" aria-hidden="true"></span>
+
+          <!-- FOTO 1 : SAMPUL -->
+          <figure class="polaroid polaroid--cover is-empty" data-photo style="--r:3deg">
+            <span class="tape"></span>
+            <div class="polaroid__frame">
+              <img src="images/01-suasana-desa.jpeg" alt="Suasana Desa Kaliurip" loading="eager" />
+              <div class="polaroid__empty">
+                <svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                <span>Tempat Foto</span>
+              </div>
+            </div>
+            <figcaption>Suasana Desa</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C180 100 360 0 600 40s420 70 620 20c80-20 160-30 220-14V90H0z"/></svg>
+    </section>
+
+    <!-- ============ ARTIKEL ============ -->
+    <div class="container layout">
+
+      <!-- Daftar isi samping (desktop) -->
+      <aside class="toc" aria-label="Daftar isi">
+        <div class="toc__box">
+          <p class="toc__title">Daftar Isi</p>
+          <ol>
+            <li><a href="#permasalahan" data-spy><span>1</span>Permasalahan</a></li>
+            <li><a href="#bahaya" data-spy><span>2</span>Bahaya Kolam Ikan</a></li>
+            <li><a href="#penanganan" data-spy><span>3</span>Penanganan</a></li>
+            <li><a href="#dokumentasi" data-spy><span>•</span>Dokumentasi Survei</a></li>
+            <li><a href="#kesimpulan" data-spy><span>4</span>Kesimpulan</a></li>
+          </ol>
+          <div class="toc__art" aria-hidden="true"></div>
+        </div>
+      </aside>
+
+      <article class="article">
+
+        <!-- ===== 1. PERMASALAHAN ===== -->
+        <section class="panel reveal" id="permasalahan">
+          <div class="panel__art" aria-hidden="true">
+            <span class="shape shape--ring" style="width:220px;height:220px;right:-70px;top:-70px"></span>
+            <span class="shape shape--ring" style="width:140px;height:140px;right:-30px;top:-30px"></span>
+            <span class="shape shape--dots" style="width:120px;height:90px;right:30px;bottom:24px"></span>
+          </div>
+
+          <header class="panel__head">
+            <span class="num">1</span>
+            <div>
+              <p class="eyebrow">Bagian Satu</p>
+              <h2>Permasalahan</h2>
+            </div>
+          </header>
+
+          <div class="prose">
+            <p>Kesadaran masyarakat akan pentingnya penggunaan septic tank di Kabupaten Banjarnegara masih tergolong rendah. Hal ini terlihat dari masih adanya warga yang belum memiliki septic tank dan menggunakan kolam sebagai tempat pembuangan limbah toilet. Salah satu wilayah yang mengalami permasalahan tersebut adalah <strong>Desa Kaliurip, Kecamatan Madukara</strong>.</p>
+            <p>Sebagian warga masih memanfaatkan kolam ikan sebagai tempat pembuangan limbah toilet. Bahkan, beberapa kolam tersebut masih digunakan untuk memelihara ikan, seperti ikan lele, yang kemudian dikonsumsi oleh pemilik kolam.</p>
+          </div>
+
+          <!-- FOTO 2 & 3 -->
+          <div class="duo">
+            <figure class="polaroid is-empty" data-photo style="--r:-3deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/02-kondisi-kolam.jpeg" alt="Kondisi kolam ikan yang digunakan sebagai tempat pembuangan limbah toilet" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Kondisi Kolam</figcaption>
+            </figure>
+
+            <figure class="polaroid is-empty" data-photo style="--r:2.5deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/03-saluran-pipa.jpeg" alt="Saluran pipa pembuangan limbah toilet menuju kolam" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Saluran Pipa</figcaption>
+            </figure>
+          </div>
+
+          <div class="prose">
+            <p>Berdasarkan kondisi tersebut, terdapat dua alasan yang membuat warga enggan beralih:</p>
+          </div>
+
+          <div class="reasons">
+            <div class="reason">
+              <span class="reason__n">A</span>
+              <p>Kolam dianggap <strong>mampu menampung</strong> limbah toilet.</p>
+            </div>
+            <div class="reason">
+              <span class="reason__n">B</span>
+              <p>Muncul anggapan bahwa <strong>semakin banyak penghuni rumah</strong>, semakin besar pula ukuran septic tank yang dibutuhkan.</p>
+            </div>
+          </div>
+
+          <div class="prose">
+            <p>Anggapan tersebut menjadi salah satu alasan warga enggan beralih menggunakan septic tank yang sesuai dengan standar kesehatan lingkungan.</p>
+          </div>
+
+          <blockquote class="pull">
+            <svg class="pull__q" viewBox="0 0 48 48" width="40" height="40" fill="currentColor" aria-hidden="true"><path d="M10 30c0-9 5-15 13-17l1 3c-5 2-7 5-7 8h6v10H10zm20 0c0-9 5-15 13-17l1 3c-5 2-7 5-7 8h6v10H30z"/></svg>
+            Padahal, kebiasaan tersebut dapat menimbulkan berbagai risiko bagi kesehatan manusia maupun kelestarian lingkungan.
+          </blockquote>
+        </section>
+
+        <!-- ===== 2. BAHAYA ===== -->
+        <section class="panel reveal" id="bahaya">
+          <div class="panel__art" aria-hidden="true">
+            <span class="shape shape--blob" style="width:200px;height:190px;left:-70px;top:-60px"></span>
+            <span class="shape shape--lines" style="width:140px;height:140px;right:-30px;top:20px;border-radius:24px"></span>
+            <svg class="shape shape--svg float" style="right:40px;bottom:20px;width:60px" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M28 6 52 48H4z"/></svg>
+          </div>
+
+          <header class="panel__head">
+            <span class="num">2</span>
+            <div>
+              <p class="eyebrow">Bagian Dua</p>
+              <h2>Bahaya Penggunaan Kolam Ikan sebagai Tempat Pembuangan Limbah Toilet</h2>
+            </div>
+          </header>
+
+          <div class="split">
+            <div class="split__text prose">
+              <p>Beberapa dampak yang dapat ditimbulkan dari penggunaan kolam ikan sebagai tempat pembuangan limbah toilet antara lain mikroorganisme berbahaya, bau tidak sedap, pencemaran tanah dan air tanah, serta meningkatnya risiko gangguan kesehatan.</p>
+              <p>Apabila ikan hidup di lingkungan yang tercemar lalu dikonsumsi, terdapat potensi risiko kesehatan, bergantung pada jenis dan tingkat pencemarannya.</p>
+            </div>
+
+            <!-- FOTO 4 -->
+            <figure class="polaroid is-empty" data-photo style="--r:3deg; --w:300px">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/04-ikan-lele.jpeg" alt="Ikan lele yang dipelihara di kolam" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Ikan Lele</figcaption>
+            </figure>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <span class="card__ico">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="16" cy="16" r="6"/><path d="M16 4v4M16 24v4M4 16h4M24 16h4M7.5 7.5l2.8 2.8M21.7 21.7l2.8 2.8M7.5 24.5l2.8-2.8M21.7 10.3l2.8-2.8"/></svg>
+              </span>
+              <h3>Tempat berkembangnya mikroorganisme berbahaya</h3>
+              <p>Limbah yang tidak dikelola dengan baik dapat mengandung mikroorganisme yang berpotensi menyebabkan penyakit, terutama jika tercampur dengan limbah toilet.</p>
+            </article>
+
+            <article class="card">
+              <span class="card__ico">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 11c3-3 5 3 8 0s5 3 8 0 4 2 6 0M5 17c3-3 5 3 8 0s5 3 8 0 4 2 6 0M5 23c3-3 5 3 8 0s5 3 8 0 4 2 6 0"/></svg>
+              </span>
+              <h3>Menimbulkan bau tidak sedap</h3>
+              <p>Penumpukan bahan organik dan limbah dapat menyebabkan penurunan kualitas air serta menimbulkan bau yang mengganggu kenyamanan warga.</p>
+            </article>
+
+            <article class="card">
+              <span class="card__ico">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4c5 6 8 10 8 14a8 8 0 0 1-16 0c0-4 3-8 8-14z"/><path d="M12 19a4 4 0 0 0 4 4"/></svg>
+              </span>
+              <h3>Mencemari tanah dan air tanah</h3>
+              <p>Air limbah yang meresap ke dalam tanah tanpa melalui proses pengolahan dapat menyebabkan pencemaran tanah dan berpotensi mencemari sumber air tanah.</p>
+            </article>
+
+            <article class="card">
+              <span class="card__ico">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27S4 20 4 12a6 6 0 0 1 12-2 6 6 0 0 1 12 2c0 8-12 15-12 15z"/><path d="M8 15h4l2-3 3 6 2-3h5"/></svg>
+              </span>
+              <h3>Meningkatkan risiko gangguan kesehatan</h3>
+              <p>Apabila ikan hidup di lingkungan yang tercemar dan kemudian dikonsumsi, terdapat potensi risiko kesehatan, bergantung pada jenis dan tingkat pencemarannya.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== 3. PENANGANAN ===== -->
+        <section class="panel reveal" id="penanganan">
+          <div class="panel__art" aria-hidden="true">
+            <span class="shape shape--disc" style="width:160px;height:160px;right:-50px;top:-50px"></span>
+            <span class="shape shape--ring" style="width:260px;height:260px;right:-100px;top:-100px"></span>
+            <span class="shape shape--dots" style="width:110px;height:110px;left:20px;bottom:20px"></span>
+          </div>
+
+          <header class="panel__head">
+            <span class="num">3</span>
+            <div>
+              <p class="eyebrow">Bagian Tiga</p>
+              <h2>Penanganan terhadap Masyarakat Setempat</h2>
+            </div>
+          </header>
+
+          <div class="prose">
+            <p>Penanganan terhadap masyarakat yang masih menggunakan kolam ikan sebagai tempat pembuangan limbah toilet perlu dilakukan melalui pendekatan <strong>kesehatan lingkungan, edukasi, dan pemberdayaan masyarakat</strong>.</p>
+            <p>Beberapa upaya yang dapat dilakukan antara lain:</p>
+          </div>
+
+          <ol class="steps">
+            <li>
+              <span class="steps__n">01</span>
+              <div>
+                <h3>Melakukan sosialisasi</h3>
+                <p>Memberikan penjelasan kepada masyarakat mengenai bahaya pembuangan limbah toilet ke kolam ikan serta dampaknya terhadap kesehatan manusia dan lingkungan.</p>
+              </div>
+            </li>
+            <li>
+              <span class="steps__n">02</span>
+              <div>
+                <h3>Memberikan edukasi sanitasi</h3>
+                <p>Meningkatkan pengetahuan masyarakat tentang pentingnya sanitasi yang baik, fungsi septic tank, serta cara pengelolaan limbah toilet yang sesuai dengan standar kesehatan lingkungan.</p>
+              </div>
+            </li>
+            <li>
+              <span class="steps__n">03</span>
+              <div>
+                <h3>Melakukan pendekatan persuasif</h3>
+                <p>Mengajak masyarakat berdiskusi secara baik tanpa menyalahkan atau menghakimi kebiasaan mereka. Pendekatan ini bertujuan untuk membangun kesadaran masyarakat agar bersedia mengubah kebiasaan yang berisiko terhadap kesehatan.</p>
+              </div>
+            </li>
+            <li>
+              <span class="steps__n">04</span>
+              <div>
+                <h3>Mengadakan musyawarah warga</h3>
+                <p>Melibatkan ketua RT/RW, tokoh masyarakat, dan warga setempat untuk membahas permasalahan sanitasi serta mencari solusi yang dapat diterapkan bersama.</p>
+              </div>
+            </li>
+            <li>
+              <span class="steps__n">05</span>
+              <div>
+                <h3>Menyediakan alternatif pengelolaan limbah</h3>
+                <p>Mengarahkan masyarakat untuk menggunakan septic tank yang memenuhi persyaratan teknis dan kesehatan lingkungan atau sistem pengolahan air limbah domestik yang sesuai dengan kondisi wilayah.</p>
+              </div>
+            </li>
+            <li>
+              <span class="steps__n">06</span>
+              <div>
+                <h3>Melakukan kegiatan gotong royong</h3>
+                <p>Mengajak masyarakat bekerja sama dalam memperbaiki saluran pembuangan limbah dan menjaga kebersihan lingkungan sekitar.</p>
+              </div>
+            </li>
+            <li>
+              <span class="steps__n">07</span>
+              <div>
+                <h3>Melakukan pemantauan dan evaluasi</h3>
+                <p>Bekerja sama dengan petugas kesehatan lingkungan atau puskesmas untuk memantau kondisi sanitasi, kualitas lingkungan, serta perubahan perilaku masyarakat setelah diberikan edukasi.</p>
+              </div>
+            </li>
+          </ol>
+
+          <!-- PERBANDINGAN: FOTO 5 & 6 -->
+          <div class="compare-head">
+            <h3>Perbandingan: Kolam dan Septic Tank Sesuai SNI</h3>
+            <p>Gambaran perbedaan antara kolam yang digunakan sebagai tempat pembuangan limbah dan septic tank yang memenuhi standar (SNI).</p>
+          </div>
+
+          <div class="duo duo--compare">
+            <figure class="polaroid is-empty" data-photo style="--r:-2.5deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/05-kolam-pembuangan.jpeg" alt="Kolam yang digunakan sebagai tempat pembuangan limbah toilet" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Kolam Pembuangan Limbah</figcaption>
+            </figure>
+
+            <span class="vs" aria-hidden="true">VS</span>
+
+            <figure class="polaroid is-empty" data-photo style="--r:2.5deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/06-septic-tank-sni.jpeg" alt="Septic tank yang sesuai dengan SNI" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Septic Tank Sesuai SNI</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- ===== DOKUMENTASI SURVEI ===== -->
+        <section class="panel reveal" id="dokumentasi">
+          <div class="panel__art" aria-hidden="true">
+            <span class="shape shape--blob" style="width:220px;height:200px;right:-80px;bottom:-70px"></span>
+            <span class="shape shape--lines" style="width:130px;height:130px;left:-30px;top:-30px;border-radius:50%"></span>
+            <svg class="shape shape--svg float-slow" style="right:40px;top:26px;width:90px" viewBox="0 0 90 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M3 15c8-14 14 14 22 0s14 14 22 0 14 14 22 0 14 14 18 0"/></svg>
+          </div>
+
+          <header class="panel__head">
+            <span class="num num--dot">•</span>
+            <div>
+              <p class="eyebrow">Dokumentasi</p>
+              <h2>Kegiatan Survei di Lapangan</h2>
+            </div>
+          </header>
+
+          <!-- FOTO 7 - 11 -->
+          <div class="survey">
+            <figure class="polaroid is-empty" data-photo style="--r:-3deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/07-kegiatan-survei-1.jpeg" alt="Kegiatan survei di lapangan" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Kegiatan Survei</figcaption>
+            </figure>
+
+            <figure class="polaroid is-empty" data-photo style="--r:2deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/08-kegiatan-survei-2.jpeg" alt="Kegiatan survei di lapangan" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Kegiatan Survei</figcaption>
+            </figure>
+
+            <figure class="polaroid is-empty" data-photo style="--r:-1.5deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/09-kegiatan-survei-3.jpeg" alt="Kegiatan survei di lapangan" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Kegiatan Survei</figcaption>
+            </figure>
+
+            <figure class="polaroid is-empty" data-photo style="--r:2.5deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/10-kegiatan-survei-4.jpeg" alt="Kegiatan survei di lapangan" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Kegiatan Survei</figcaption>
+            </figure>
+
+            <figure class="polaroid is-empty" data-photo style="--r:-2.5deg">
+              <span class="tape"></span>
+              <div class="polaroid__frame">
+                <img src="images/11-kegiatan-survei-5.jpeg" alt="Kegiatan survei di lapangan" loading="lazy" />
+                <div class="polaroid__empty">
+                  <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a3 3 0 0 1 3-3h5l3-4h14l3 4h5a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><circle cx="24" cy="25" r="7.5"/></svg>
+                  <span>Tempat Foto</span>
+                </div>
+              </div>
+              <figcaption>Kegiatan Survei</figcaption>
+            </figure>
+          </div>
+        </section>
+
+      </article>
+    </div>
+
+    <!-- ============ 4. KESIMPULAN ============ -->
+    <section class="conclusion" id="kesimpulan">
+      <svg class="wave wave--top" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C200 90 420 0 700 36s500 60 740 4V0H0z"/></svg>
+
+      <div class="conclusion__art" aria-hidden="true">
+        <span class="shape shape--ring" style="width:380px;height:380px;right:-120px;top:40px"></span>
+        <span class="shape shape--ring" style="width:240px;height:240px;right:-50px;top:110px"></span>
+        <span class="shape shape--dots" style="width:200px;height:140px;left:4%;bottom:60px"></span>
+        <span class="shape shape--lines" style="width:160px;height:160px;left:-40px;top:80px;border-radius:50%"></span>
+        <svg class="shape shape--svg spin" style="left:46%;top:60px;width:44px" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M22 4v36M4 22h36"/></svg>
+      </div>
+
+      <div class="container conclusion__inner reveal">
+        <header class="panel__head panel__head--light">
+          <span class="num">4</span>
+          <div>
+            <p class="eyebrow">Bagian Empat</p>
+            <h2>Kesimpulan</h2>
+          </div>
+        </header>
+
+        <div class="conclusion__grid">
+          <p class="conclusion__lead">Penggunaan kolam ikan sebagai tempat pembuangan limbah toilet merupakan salah satu permasalahan sanitasi lingkungan yang perlu mendapatkan perhatian.</p>
+          <div class="conclusion__text">
+            <p>Kebiasaan tersebut berpotensi menyebabkan pencemaran air dan tanah, mengganggu kehidupan ikan, serta meningkatkan risiko gangguan kesehatan masyarakat.</p>
+            <p>Oleh karena itu, diperlukan peningkatan kesadaran masyarakat melalui sosialisasi, edukasi sanitasi, pendekatan persuasif, dan kerja sama antara masyarakat, pemerintah desa, serta petugas kesehatan lingkungan. Dengan demikian, diharapkan masyarakat Desa Kaliurip dapat menerapkan sistem pengelolaan limbah yang lebih aman, sehat, dan sesuai dengan standar kesehatan lingkungan.</p>
+          </div>
+        </div>
+
+        <ul class="keywords">
+          <li>Sosialisasi</li>
+          <li>Edukasi Sanitasi</li>
+          <li>Pendekatan Persuasif</li>
+          <li>Kerja Sama</li>
+          <li>Septic Tank Sesuai Standar</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p><strong>Sanitasi Kaliurip</strong> — Desa Kaliurip, Kecamatan Madukara, Kabupaten Banjarnegara</p>
+      <p class="footer__small">© <span id="year">2025</span> · Artikel Kesehatan Lingkungan</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Tutup">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>
+    </button>
+    <figure class="lightbox__fig">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
